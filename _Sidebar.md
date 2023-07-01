@@ -1,1 +1,1 @@
-<https://dawnstar.gitbook.io/vehicle-docs/>
+<https://github.com/dwnstr/docs/>
